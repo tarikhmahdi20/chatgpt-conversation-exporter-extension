@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <style>
+    body {
+      width: 250px;
+      padding: 15px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    h2 {
+      font-size: 18px;
+      margin-top: 0;
+      color: #10a37f;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    .footer {
+      margin-top: 15px;
+      font-size: 12px;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>ChatGPT PDF Export</h2>
+  <p>Export your current ChatGPT conversation to a professional PDF.</p>
+
+  <button id="exportPdfBtn" style="
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #10a37f, #0d8a6a);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 10px 0 5px 0;
+    font-size: 14px;
+    box-shadow: 0 2px 8px rgba(16, 163, 127, 0.2);
+  ">Export as PDF</button>
+
+  <button id="exportTxtBtn" style="
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #444, #222);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 5px 0 10px 0;
+    font-size: 14px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  ">Export as Text (.txt)</button>
+
+  <div id="status" style="font-size: 12px; color: #666; text-align: center; margin-top: 5px;"></div>
+
+  <div class="footer">Premium Exporter v1.0</div>
+  <script src="popup.js"></script>
+</body>
+
+</html>
